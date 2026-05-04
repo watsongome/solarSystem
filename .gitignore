@@ -1,0 +1,8 @@
+.env
+.env.local
+.env.production
+*.log
+x64/
+solarSystemV0.2.vcxproj
+solarSystemV0.2.vcxproj.filters
+solarSystemV0.2.vcxproj.user
